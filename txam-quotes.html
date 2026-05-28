@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas American Insurers | Get Your Free Quote Today</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        teal: '#48848D',
+                        'teal-dark': '#2D6B73',
+                        'teal-light': '#E8F4F5',
+                        navy: '#1C2B3A',
+                        'navy-light': '#2A3D52',
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+
+        .hero-bg {
+            background: linear-gradient(150deg, #1C2B3A 0%, #253546 60%, #1e3d4d 100%);
+        }
+
+        .teal-gradient {
+            background: linear-gradient(135deg, #48848D 0%, #2D6B73 100%);
+        }
+
+        .quote-card {
+            transition: all 0.22s ease;
+            border: 2px solid #f0f0f0;
+        }
+        .quote-card:hover {
+            border-color: #48848D;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(72,132,141,0.15);
+        }
+        .quote-card:hover .card-icon {
+            background: #48848D;
+        }
+        .quote-card:hover .card-icon i {
+            color: white;
+        }
+
+        .carrier-pill {
+            transition: all 0.18s ease;
+            border: 1.5px solid #e0eef0;
+        }
+        .carrier-pill:hover {
+            background: #48848D;
+            color: white;
+            border-color: #48848D;
+        }
+
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: #48848D;
+            border-radius: 2px;
+            margin: 0 auto;
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            background: #E8F4F5;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up { animation: fadeUp 0.6s ease both; }
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+    <!-- TOP CONTACT BAR -->
+    <div style="background:#1C2B3A;" class="text-white py-2.5 px-4">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-center sm:justify-between items-center gap-2 text-sm">
+            <span class="text-gray-400">Independent Insurance Agency &mdash; Serving All of Texas</span>
+            <div class="flex gap-5">
+                <a href="tel:8178773101" class="hover:text-[#48848D] transition-colors">
+                    <i class="fas fa-phone text-[#48848D] mr-1.5 text-xs"></i>Fort Worth: (817) 877-3101
+                </a>
+                <a href="tel:8064450222" class="hover:text-[#48848D] transition-colors">
+                    <i class="fas fa-phone text-[#48848D] mr-1.5 text-xs"></i>Lubbock: (806) 445-0222
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero-bg text-white pt-16 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <!-- Logo -->
+            <div class="mb-8 fade-up">
+                <img src="https://www.txam.com/files/logo.png"
+                     alt="Texas American Insurers"
+                     class="h-20 mx-auto drop-shadow-lg"
+                     onerror="this.replaceWith(document.createTextNode('Texas American Insurers'))">
+            </div>
+
+            <!-- Badge -->
+            <div class="fade-up delay-1 inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-7 text-sm text-gray-300">
+                <i class="fas fa-star text-[#48848D] text-xs"></i>
+                We reached out to you &mdash; because finding the right insurance shouldn't be hard
+            </div>
+
+            <h1 class="fade-up delay-2 text-4xl md:text-5xl font-extrabold leading-tight mb-5">
+                Better Coverage.<br>
+                <span style="color:#48848D;">Better Rates. Less Work.</span>
+            </h1>
+
+            <p class="fade-up delay-3 text-lg text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                As a licensed independent agency, we shop <strong class="text-white">22+ top-rated carriers</strong>
+                at once — so you get the best price on auto, home, business, and specialty insurance without calling around.
+            </p>
+
+            <div class="fade-up delay-3 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="teal-gradient text-white font-bold px-9 py-4 rounded-xl text-base hover:opacity-90 transition-opacity shadow-lg shadow-teal-900/30">
+                    <i class="fas fa-bolt mr-2"></i>Get My Free Quote Now
+                </a>
+                <a href="tel:8178773101"
+                   class="bg-white/10 border border-white/25 text-white font-semibold px-9 py-4 rounded-xl text-base hover:bg-white/20 transition-colors">
+                    <i class="fas fa-phone mr-2"></i>Talk to an Agent
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div style="background:#48848D;" class="text-white py-4 px-4">
+        <div class="max-w-5xl mx-auto flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm font-medium">
+            <span><i class="fas fa-check-circle mr-1.5 opacity-80"></i>Free to Use &mdash; No Obligation</span>
+            <span><i class="fas fa-check-circle mr-1.5 opacity-80"></i>22+ Carriers Compared</span>
+            <span><i class="fas fa-check-circle mr-1.5 opacity-80"></i>Personal &amp; Business Coverage</span>
+            <span><i class="fas fa-check-circle mr-1.5 opacity-80"></i>Licensed Texas Agents</span>
+            <span><i class="fas fa-check-circle mr-1.5 opacity-80"></i>Hurst &amp; Lubbock Offices</span>
+        </div>
+    </div>
+
+    <!-- PERSONAL INSURANCE -->
+    <section class="bg-white py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <p class="text-[#48848D] font-semibold text-xs uppercase tracking-widest mb-2">Start Here</p>
+                <h2 class="text-3xl font-bold text-[#1C2B3A] mb-3">Personal Insurance Quotes</h2>
+                <div class="divider mb-4"></div>
+                <p class="text-gray-500 text-sm max-w-lg mx-auto">Click any coverage type below to go directly to the online quote form.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-car text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Auto Insurance</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-house text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Homeowners</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-building text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Renters Insurance</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-motorcycle text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Motorcycle</p>
+                    <p class="text-[#48840D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-ship text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Boat &amp; Watercraft</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-water text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Flood Insurance</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-caravan text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Recreational Vehicle</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <!-- All Personal - Featured -->
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="block rounded-2xl p-5 text-center cursor-pointer"
+                   style="background:#E8F4F5; border:2px solid #48848D;">
+                    <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-3"
+                         style="background:#48848D;">
+                        <i class="fas fa-shield-halved text-white text-lg"></i>
+                    </div>
+                    <p class="font-bold text-[#1C2B3A] text-sm leading-snug">All Personal Lines</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-bold">Instant Quote →</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BUSINESS INSURANCE -->
+    <section class="py-16 px-4" style="background:#F5F8F9;">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <p class="text-[#48848D] font-semibold text-xs uppercase tracking-widest mb-2">Protect Your Business</p>
+                <h2 class="text-3xl font-bold text-[#1C2B3A] mb-3">Business Insurance Quotes</h2>
+                <div class="divider mb-4"></div>
+                <p class="text-gray-500 text-sm max-w-lg mx-auto">From small operations to specialty industries — coverage for every kind of business.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+                <a href="https://secureformsolutions.com/form/txam.com/business" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-briefcase text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Business Owners Policy</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/commauto" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-truck text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Commercial Auto</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/comm_building" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-warehouse text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Commercial Property</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/workcomp" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-hard-hat text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Workers Compensation</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/liability" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-scale-balanced text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">General Liability</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/profliability" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-user-tie text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Professional Liability</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/contractors" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-screwdriver-wrench text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Contractors</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/church" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-church text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Church Insurance</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/restaurantquote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-utensils text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Restaurant</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/nonprofit" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-hand-holding-heart text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Non-Profit</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://txam.com/daycare-quote" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-child text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Child Care / Daycare</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/apartmentowners" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-city text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Apartment Building</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+                <a href="https://secureformsolutions.com/form/txam.com/builders_risk" target="_blank"
+                   class="quote-card bg-white rounded-2xl p-5 text-center cursor-pointer block">
+                    <div class="card-icon w-12 h-12 bg-[#E8F4F5] rounded-xl flex items-center justify-center mx-auto mb-3 transition-colors">
+                        <i class="fas fa-helmet-safety text-[#48848D] text-lg transition-colors"></i>
+                    </div>
+                    <p class="font-semibold text-[#1C2B3A] text-sm leading-snug">Builders Risk</p>
+                    <p class="text-[#48848D] text-xs mt-1.5 font-medium">Get Quote →</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="bg-white py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <p class="text-[#48848D] font-semibold text-xs uppercase tracking-widest mb-2">Why Texas American</p>
+                <h2 class="text-3xl font-bold text-[#1C2B3A] mb-3">The Independent Advantage</h2>
+                <div class="divider mb-4"></div>
+                <p class="text-gray-500 text-sm max-w-lg mx-auto">Unlike agents tied to a single company, we work for <em>you</em> — not the insurance carrier.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-magnifying-glass-dollar text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">We Shop for You</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">We compare 22+ carriers at once so you don't have to make a single extra call.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-dollar text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">Cut Your Costs</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Our goal is simple: the best coverage at the lowest rate. We're motivated to save you money.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-location-dot text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">Local Texas Agents</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Two offices — Hurst (DFW) and Lubbock. Real agents who know Texas insurance law.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-layer-group text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">Personal &amp; Business</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">One agency for your home, auto, and business needs. Bundle and save even more.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">Fast Online Quotes</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Start your quote in minutes online &mdash; no waiting, no pressure, no obligation.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 border border-gray-100">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset text-[#48848D] text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#1C2B3A] mb-1">Ongoing Support</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">We're here at renewal, during claims, and any time your needs change — not just at signup.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRIERS -->
+    <section class="py-16 px-4" style="background:#F5F8F9;">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <p class="text-[#48848D] font-semibold text-xs uppercase tracking-widest mb-2">Our Carrier Network</p>
+                <h2 class="text-3xl font-bold text-[#1C2B3A] mb-3">22+ Trusted Insurance Companies</h2>
+                <div class="divider mb-4"></div>
+                <p class="text-gray-500 text-sm max-w-lg mx-auto">We work with the best carriers in the business — so you always have options.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3">
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Liberty Mutual</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Progressive</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Travelers</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Allstate</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Hartford</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Safeco</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Kemper</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">National General</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">State Auto</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">AM Trust</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">American Strategic</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Columbia</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Foremost</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Germania</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Guide One</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">HOAIC</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Humana</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Mercury</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Texas Mutual</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">United Fire</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">USLI</span>
+                <span class="carrier-pill bg-white text-gray-700 font-medium text-sm px-4 py-2.5 rounded-xl cursor-default">Utica National</span>
+            </div>
+
+            <p class="text-center text-gray-400 text-xs mt-6">And more — our network grows regularly to give you even more options.</p>
+        </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="hero-bg py-16 px-4 text-white text-center">
+        <div class="max-w-2xl mx-auto">
+            <img src="https://www.txam.com/files/logo.png"
+                 alt="Texas American Insurers"
+                 class="h-14 mx-auto mb-6 opacity-90"
+                 onerror="this.style.display='none'">
+            <h2 class="text-3xl font-bold mb-4">Ready to See What You Could Save?</h2>
+            <p class="text-gray-300 mb-8 text-base leading-relaxed">
+                It takes just a few minutes to get a free quote. No commitment, no pressure —
+                just real options from real carriers at the best price we can find you.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://secureformsolutions.com/form/txam.com/instant-quote" target="_blank"
+                   class="teal-gradient font-bold px-9 py-4 rounded-xl text-base hover:opacity-90 transition-opacity shadow-lg">
+                    <i class="fas fa-bolt mr-2"></i>Start My Free Quote
+                </a>
+                <a href="https://www.txam.com" target="_blank"
+                   class="bg-white/10 border border-white/25 font-semibold px-9 py-4 rounded-xl text-base hover:bg-white/20 transition-colors">
+                    <i class="fas fa-globe mr-2"></i>Visit Our Website
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="background:#111d28;" class="text-gray-400 py-10 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid sm:grid-cols-3 gap-8 mb-8">
+
+                <div>
+                    <p class="text-white font-semibold mb-3">Texas American Insurers</p>
+                    <p class="text-sm leading-relaxed">An independent insurance agency proudly serving individuals and businesses across the state of Texas.</p>
+                </div>
+
+                <div>
+                    <p class="text-white font-semibold mb-3">Fort Worth / DFW</p>
+                    <p class="text-sm mb-1"><i class="fas fa-location-dot text-[#48848D] mr-2 text-xs"></i>Hurst, TX</p>
+                    <a href="tel:8178773101" class="text-sm hover:text-[#48848D] transition-colors">
+                        <i class="fas fa-phone text-[#48848D] mr-2 text-xs"></i>(817) 877-3101
+                    </a>
+                </div>
+
+                <div>
+                    <p class="text-white font-semibold mb-3">Lubbock</p>
+                    <p class="text-sm mb-1"><i class="fas fa-location-dot text-[#48848D] mr-2 text-xs"></i>Lubbock, TX</p>
+                    <a href="tel:8064450222" class="text-sm hover:text-[#48848D] transition-colors">
+                        <i class="fas fa-phone text-[#48848D] mr-2 text-xs"></i>(806) 445-0222
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                <span>&copy; 2026 Texas American Insurers, Inc. All rights reserved.</span>
+                <a href="https://www.txam.com" target="_blank" class="hover:text-[#48848D] transition-colors">
+                    <i class="fas fa-globe mr-1"></i>txam.com
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
